@@ -11,3 +11,8 @@ Heterogeneous Parallel Programming course from Coursera
 ## OpenCL guides
 
 [http://www.fixstars.com/en/opencl/book/OpenCLProgrammingBook/contents/](http://www.fixstars.com/en/opencl/book/OpenCLProgrammingBook/contents/)
+
+Reference
+
+[https://www.khronos.org/files/opencl20-quick-reference-card.pdf](https://www.khronos.org/files/opencl20-quick-reference-card.pdf)
+
